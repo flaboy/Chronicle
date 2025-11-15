@@ -315,11 +315,6 @@ public struct LogConsoleView: View {
                         optionsMenu(exportString: exportText())
                             .persistingMenuIfAvailable()
                     }
-                    if #available(iOS 26, tvOS 26, *){
-                        ToolbarSpacer(.flexible, placement: .bottomBar)
-                        DefaultToolbarItem(kind: .search, placement: .bottomBar)
-                        ToolbarSpacer(.fixed, placement: .bottomBar)
-                    }
                     ToolbarItem(placement: .bottomBar) {
                         Button(role: .destructive) {
                             showClearConfirmation = true
